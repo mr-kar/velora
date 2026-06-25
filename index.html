@@ -1,0 +1,493 @@
+<doctype html>
+    <html lang="en">
+        <head>
+            <meta charset="UTF-8">
+            <meta name="viewport"
+                content="width=device-width, initial-scale=1.0">
+            <title>Velora</title>
+            <script
+                src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+        </head>
+        <body class="bg-white text-gray-800">
+
+            <!-- NAVBAR -->
+            <nav class="sticky top-0 z-50 bg-white shadow-md">
+
+                <div
+                    class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+
+                    <!-- LOGO -->
+                    <h1 class="text-2xl font-bold tracking-wide">
+                        VELORA.
+                    </h1>
+
+                    <!-- MENU -->
+                    <ul class="hidden md:flex items-center gap-8 font-medium">
+
+                        <li>
+                            <a href="#home"
+                                class="hover:text-gray-500 duration-300">
+                                Home
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="#collection"
+                                class="hover:text-gray-500 duration-300">
+                                Collection
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="#about"
+                                class="hover:text-gray-500 duration-300">
+                                About
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="#testimoni"
+                                class="hover:text-gray-500 duration-300">
+                                Reviews
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="#contact"
+                                class="hover:text-gray-500 duration-300">
+                                Contact
+                            </a>
+                        </li>
+
+                    </ul>
+
+                    <!-- BUTTON -->
+                    <a
+                        href="#collection"
+                        class="bg-black text-white px-5 py-2 rounded-xl hover:bg-gray-800 duration-300">
+                        Shop Now
+                    </a>
+
+                </div>
+
+            </nav>
+
+            <!-- HERO SECTION -->
+            <section
+                id="home"
+                class="min-h-screen flex flex-col md:flex-row items-center justify-between px-6 py-16 max-w-7xl mx-auto gap-12">
+
+                <!-- TEXT -->
+                <div class="flex-1">
+
+                    <p class="uppercase tracking-[5px] text-gray-500 text-sm">
+                        New Collection 2026
+                    </p>
+
+                    <h2
+                        class="text-5xl md:text-6xl font-bold leading-tight mt-6">
+                        Wear Confidence,
+                        Not Just Clothes.
+                    </h2>
+
+                    <p class="mt-6 text-gray-600 leading-relaxed max-w-lg">
+                        Minimalist streetwear crafted for everyday comfort
+                        and effortless style.
+                    </p>
+
+                    <div class="mt-8 flex gap-4">
+
+                        <a
+                            href="#collection"
+                            class="bg-black text-white px-7 py-3 rounded-xl hover:bg-gray-800 duration-300">
+                            Explore Collection
+                        </a>
+
+                        <a
+                            href="#about"
+                            class="border border-black px-7 py-3 rounded-xl hover:bg-black hover:text-white duration-300">
+                            Learn More
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <!-- IMAGE -->
+                <div class="flex-1">
+
+                    <img
+                        src="hero.jpg"
+                        alt
+                        class="w-full rounded-3xl shadow-2xl">
+
+                </div>
+
+            </section>
+
+            <!-- COLLECTION SECTION -->
+            <section
+                id="collection"
+                class="px-6 py-20 bg-gray-100">
+
+                <div class="max-w-7xl mx-auto">
+
+                    <div class="text-center">
+
+                        <p
+                            class="text-gray-500 uppercase tracking-[4px] text-sm">
+                            Featured Products
+                        </p>
+
+                        <h2 class="text-4xl font-bold mt-4">
+                            Our Best Collection ✨
+                        </h2>
+
+                    </div>
+
+                    <!-- PRODUCTS -->
+                    <div class="grid md:grid-cols-3 gap-8 mt-14">
+
+                        <!-- CARD -->
+                        <div
+                            class="bg-white rounded-3xl overflow-hidden shadow hover:-translate-y-2 duration-300">
+
+                            <img
+                                src="product1.jpg"
+                                alt
+                                class="w-full h-[350px] object-cover">
+
+                            <div class="p-5">
+
+                                <h3 class="text-2xl font-semibold">
+                                    Oversized Hoodie
+                                </h3>
+
+                                <p class="text-gray-500 mt-2">
+                                    Soft premium cotton with minimalist design.
+                                </p>
+
+                                <div
+                                    class="flex items-center justify-between mt-5">
+
+                                    <p class="font-bold text-lg">
+                                        Rp299.000
+                                    </p>
+
+                                    <button
+                                        class="bg-black text-white px-4 py-2 rounded-xl">
+                                        Buy
+                                    </button>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <!-- CARD -->
+                        <div
+                            class="bg-white rounded-3xl overflow-hidden shadow hover:-translate-y-2 duration-300">
+
+                            <img
+                                src="product2.jpg"
+                                alt
+                                class="w-full h-[350px] object-cover">
+
+                            <div class="p-5">
+
+                                <h3 class="text-2xl font-semibold">
+                                    Streetwear T-Shirt
+                                </h3>
+
+                                <p class="text-gray-500 mt-2">
+                                    Casual fit perfect for daily outfit.
+                                </p>
+
+                                <div
+                                    class="flex items-center justify-between mt-5">
+
+                                    <p class="font-bold text-lg">
+                                        Rp179.000
+                                    </p>
+
+                                    <button
+                                        class="bg-black text-white px-4 py-2 rounded-xl">
+                                        Buy
+                                    </button>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <!-- CARD -->
+                        <div
+                            class="bg-white rounded-3xl overflow-hidden shadow hover:-translate-y-2 duration-300">
+
+                            <img
+                                src="product3.jpg"
+                                alt
+                                class="w-full h-[350px] object-cover">
+
+                            <div class="p-5">
+
+                                <h3 class="text-2xl font-semibold">
+                                    Cargo Pants
+                                </h3>
+
+                                <p class="text-gray-500 mt-2">
+                                    Modern fit with urban street style.
+                                </p>
+
+                                <div
+                                    class="flex items-center justify-between mt-5">
+
+                                    <p class="font-bold text-lg">
+                                        Rp349.000
+                                    </p>
+
+                                    <button
+                                        class="bg-black text-white px-4 py-2 rounded-xl">
+                                        Buy
+                                    </button>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- ABOUT SECTION -->
+            <section
+                id="about"
+                class="px-6 py-20">
+
+                <div
+                    class="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+
+                    <!-- IMAGE -->
+                    <div>
+
+                        <img
+                            src="about.jpg"
+                            alt
+                            class="rounded-3xl shadow-xl">
+
+                    </div>
+
+                    <!-- TEXT -->
+                    <div>
+
+                        <p
+                            class="uppercase tracking-[4px] text-gray-500 text-sm">
+                            About Brand
+                        </p>
+
+                        <h2 class="text-4xl font-bold mt-4 leading-snug">
+                            Crafted For Modern
+                            Streetwear Culture.
+                        </h2>
+
+                        <p class="mt-6 text-gray-600 leading-relaxed">
+                            We believe fashion should feel comfortable,
+                            timeless, and expressive.
+                            Every collection is designed to blend simplicity
+                            with confidence.
+                        </p>
+
+                        <div class="mt-8 flex gap-8">
+
+                            <div>
+                                <h3 class="text-3xl font-bold">
+                                    5K+
+                                </h3>
+
+                                <p class="text-gray-500 mt-2">
+                                    Happy Customers
+                                </p>
+                            </div>
+
+                            <div>
+                                <h3 class="text-3xl font-bold">
+                                    120+
+                                </h3>
+
+                                <p class="text-gray-500 mt-2">
+                                    Product Designs
+                                </p>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- TESTIMONI SECTION -->
+            <section
+                id="testimoni"
+                class="px-6 py-20 bg-gray-100">
+
+                <div class="max-w-7xl mx-auto">
+
+                    <div class="text-center">
+
+                        <p
+                            class="uppercase tracking-[4px] text-gray-500 text-sm">
+                            Customer Reviews
+                        </p>
+
+                        <h2 class="text-4xl font-bold mt-4">
+                            What They Say 💬
+                        </h2>
+
+                    </div>
+
+                    <div class="grid md:grid-cols-3 gap-8 mt-14">
+
+                        <div class="bg-white p-8 rounded-3xl shadow">
+
+                            <p class="text-gray-600 leading-relaxed">
+                                “Bahannya nyaman banget dipakai harian,
+                                fitting-nya juga keren.”
+                            </p>
+
+                            <div class="mt-6">
+
+                                <h3 class="font-semibold">
+                                    Rizky
+                                </h3>
+
+                                <p class="text-sm text-gray-500">
+                                    Jakarta
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                        <div class="bg-white p-8 rounded-3xl shadow">
+
+                            <p class="text-gray-600 leading-relaxed">
+                                “Packaging rapi dan kualitas hoodie-nya
+                                premium parah 🔥”
+                            </p>
+
+                            <div class="mt-6">
+
+                                <h3 class="font-semibold">
+                                    Fajar
+                                </h3>
+
+                                <p class="text-sm text-gray-500">
+                                    Bandung
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                        <div class="bg-white p-8 rounded-3xl shadow">
+
+                            <p class="text-gray-600 leading-relaxed">
+                                “Desainnya clean banget, gampang dipaduin
+                                sama outfit lain.”
+                            </p>
+
+                            <div class="mt-6">
+
+                                <h3 class="font-semibold">
+                                    Dimas
+                                </h3>
+
+                                <p class="text-sm text-gray-500">
+                                    Surabaya
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- CTA SECTION -->
+            <section
+                id="contact"
+                class="px-6 py-20 bg-black text-white text-center">
+
+                <div class="max-w-3xl mx-auto">
+
+                    <p class="uppercase tracking-[4px] text-gray-400 text-sm">
+                        Limited Collection
+                    </p>
+
+                    <h2 class="text-5xl font-bold mt-5 leading-tight">
+                        Upgrade Your Style
+                        Today ⚡
+                    </h2>
+
+                    <p class="mt-6 text-gray-300 leading-relaxed">
+                        Discover our latest collection and elevate your
+                        everyday outfit with premium streetwear essentials.
+                    </p>
+
+                    <a
+                        href="https://wa.me/628xxxx"
+                        class="inline-block mt-8 bg-white text-black px-8 py-4 rounded-2xl font-semibold hover:bg-gray-200 duration-300">
+                        Shop via WhatsApp
+                    </a>
+
+                </div>
+
+            </section>
+
+            <!-- FOOTER -->
+            <footer class="bg-gray-100 px-6 py-10">
+
+                <div
+                    class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
+
+                    <h2 class="text-2xl font-bold">
+                        VELORA.
+                    </h2>
+
+                    <ul class="flex gap-6 text-gray-600">
+
+                        <li>
+                            <a href="#">Instagram</a>
+                        </li>
+
+                        <li>
+                            <a href="#">TikTok</a>
+                        </li>
+
+                        <li>
+                            <a href="#">WhatsApp</a>
+                        </li>
+
+                    </ul>
+
+                    <p class="text-gray-500 text-sm">
+                        © 2026 Velora. All rights reserved.
+                    </p>
+
+                </div>
+
+            </footer>
+
+        </body>
+    </html>
